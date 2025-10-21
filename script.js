@@ -2,7 +2,7 @@ const result = document.querySelector(".result-message")
 const humanScore = document.querySelector("#human-score")
 const machineScore = document.querySelector("#machine-score")
 
-let youWin = 0
+let youWin = 10
 let machineWin = 0
 
 const playHuman = (humanChoice) => {
